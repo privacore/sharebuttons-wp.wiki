@@ -1,4 +1,4 @@
-#Why are the Share Buttons for WordPress free and Open Source?
+# Why are the Share Buttons for WordPress free and Open Source?  
 Social Share buttons without tracking is a small project done by Privacore: When we build our own website it was hard to find a simple Wordpress plugin that didn't add some kind of tracking code/script. And that was not what we wanted - so we created out own plugin.
 
 ##How does Share Buttons work?
@@ -13,7 +13,7 @@ As an post author you can change the Image for the social post if you want anoth
 For Facebook posts the Titel and description field can be edited and tailored facebook users.
 
 ### Twitter shares from the blog post 
-As an author, you might think a post deserves to be shared as a card or large card on twitter, and you can elect which of the styles yo want to use. 
+As an author, you might think a post deserves to be shared as a card or large card on twitter, and you can select which of the styles yo want to use. 
 
 ### Linkedin shares from the blog post 
 For Linkedin posts the Titel and description field can be edited and tailored facebook users.
